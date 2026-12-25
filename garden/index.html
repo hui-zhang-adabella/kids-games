@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <style>@font-face{font-family:"ZCOOL KuaiLe";src:url(../font.woff2) format("woff2");font-display:swap}html{touch-action:pan-y;-webkit-text-size-adjust:100%}*{-webkit-touch-callout:none}</style>
-<script>document.addEventListener('gesturestart',e=>e.preventDefault());if('serviceWorker'in navigator&&location.protocol==='https:'||location.hostname==='localhost')addEventListener('load',()=>navigator.serviceWorker.register('../sw.js').catch(()=>{}))</script>
+<script>document.addEventListener('gesturestart',e=>e.preventDefault());if('serviceWorker'in navigator&&location.protocol==='https:'||location.hostname==='localhost')addEventListener('load',()=>navigator.serviceWorker.register('../sw.js').then(()=>navigator.serviceWorker.ready).then(r=>r.active.postMessage('more')).catch(()=>{}))</script>
 
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
 <style>

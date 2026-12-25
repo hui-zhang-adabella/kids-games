@@ -9,13 +9,14 @@
 <link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <style>@font-face{font-family:"ZCOOL KuaiLe";src:url(./font.woff2) format("woff2");font-display:swap}html{touch-action:pan-y;-webkit-text-size-adjust:100%}*{-webkit-touch-callout:none}</style>
-<script>document.addEventListener('gesturestart',e=>e.preventDefault());if('serviceWorker'in navigator&&location.protocol==='https:'||location.hostname==='localhost')addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))</script>
+<script>document.addEventListener('gesturestart',e=>e.preventDefault());if('serviceWorker'in navigator&&location.protocol==='https:'||location.hostname==='localhost')addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(r=>r.active.postMessage('more')).catch(()=>{}))</script>
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#f47c5d;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,340px));gap:36px;place-content:center;padding:28px;font:34px/1.2 "ZCOOL KuaiLe","PingFang SC",sans-serif}
-a{display:block;text-align:center;color:#3b1a22;background:#fff3d9;border-radius:36px;padding:22px 22px 20px;text-decoration:none;box-shadow:0 9px 0 #b94a30}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#f47c5d;display:flex;flex-wrap:wrap;gap:32px;justify-content:center;align-content:center;padding:28px;font:34px/1.2 "ZCOOL KuaiLe","PingFang SC",sans-serif}
+a{display:block;width:300px;max-width:100%;text-align:center;color:#3b1a22;background:#fff3d9;border-radius:36px;padding:22px 22px 20px;text-decoration:none;box-shadow:0 9px 0 #b94a30}
 a:active{transform:translateY(5px);box-shadow:0 4px 0 #b94a30}a:focus-visible{outline:5px solid #fff}
 img{display:block;width:100%;border-radius:24px;margin-bottom:16px}
 </style></head><body>
 <a href="garden/"><img src="garden/icon.png" alt="">星灯菜园</a>
 <a href="robots/"><img src="robots/icon.png" alt="">轰隆小队</a>
+<a href="learn/"><img src="learn/icon.png" alt="">启蒙乐园</a>
 </body></html>

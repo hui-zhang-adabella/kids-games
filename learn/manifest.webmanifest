@@ -1,0 +1,1 @@
+{"name": "启蒙乐园", "short_name": "启蒙乐园", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#8fd3d8", "theme_color": "#8fd3d8", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}

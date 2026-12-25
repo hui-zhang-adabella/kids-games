@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>大宝小宝启蒙乐园</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#8fd3d8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="启蒙乐园">
+<link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>html{touch-action:pan-y;-webkit-text-size-adjust:100%}*{-webkit-touch-callout:none}</style>
+<script>document.addEventListener('gesturestart',e=>e.preventDefault());if('serviceWorker'in navigator&&location.protocol==='https:'||location.hostname==='localhost')addEventListener('load',()=>navigator.serviceWorker.register('../sw.js').then(()=>navigator.serviceWorker.ready).then(r=>r.active.postMessage('more')).catch(()=>{}))</script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app"><p class="boot">大宝小宝启蒙乐园正在打开</p></div>
+<div id="modal" hidden></div>
+<script src="js/content.js"></script>
+<script src="js/questions.js"></script>
+<script src="js/go.js"></script>
+<script src="js/xiangqi.js"></script>
+<script src="js/lessons.js"></script>
+<script src="js/strokes-data.js"></script>
+<script src="js/audio-data.js"></script>
+<script src="lib/hanzi-writer.min.js"></script>
+<script src="js/art.js"></script>
+<script src="js/speech.js"></script>
+<script src="js/render.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
